@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # Frigga-assessment — MERN Task Manager
 
 A lightweight task board for individuals and small teams. Frigga-assessment solves the everyday problem of losing track of work by keeping tasks, priorities, due dates and progress in one searchable place.
@@ -149,3 +150,6 @@ Suggested 4 activity records:
 - [ ] Test CRUD and filters in a browser against a real MongoDB instance.
 - [ ] Capture and add screenshots under `docs/`.
 - [ ] Push this project to a **public** GitHub repository and replace this README's repository/demo details as appropriate.
+=======
+# SprintBoard
+>>>>>>> 986bf6666a433b44eafc023bae414b3d37790f67
