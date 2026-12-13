@@ -103,8 +103,6 @@ npm test
 The API integration tests use an ephemeral in-memory MongoDB instance, so they do not modify your development database. Tests cover task creation, validation, filtering, update and deletion.
 
 ## Screenshots / demo
-
-Run the application locally and capture:
 Home Page
 <img src="https://github.com/user-attachments/assets/accbccaa-53ca-47e3-bb06-1a0f75910391" width="800" alt="Screenshot 1">
 
