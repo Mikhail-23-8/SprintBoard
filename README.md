@@ -105,8 +105,8 @@ The API integration tests use an ephemeral in-memory MongoDB instance, so they d
 ## Screenshots / demo
 
 Run the application locally and capture:
-- `docs/dashboard.png` — board overview with tasks in multiple states.
-- `docs/create-task.png` — create/edit task form.
+<img src="https://github.com/user-attachments/assets/27315ee5-2bfd-429b-804a-86d35d92f77c" width="800" alt="Project Screenshot">
+(<Screenshot 2026-12-13 174636.png>)
 
 Add the screenshots to `docs/` and embed them here when captured. No hosted demo is included in this source bundle.
 
