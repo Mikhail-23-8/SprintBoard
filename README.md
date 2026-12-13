@@ -106,10 +106,10 @@ The API integration tests use an ephemeral in-memory MongoDB instance, so they d
 
 Run the application locally and capture:
 Home Page
-<img src="https://github.com/user-attachments/assets/eb792bbc-47e8-4a7e-863c-7bd5adadb819" width="800" alt="Project Screenshot 2">
+<img src="https://github.com/user-attachments/assets/accbccaa-53ca-47e3-bb06-1a0f75910391" width="800" alt="Screenshot 1">
 
 Adding Task
-<img src="https://github.com/user-attachments/assets/27315ee5-2bfd-429b-804a-86d35d92f77c" width="800" alt="Project Screenshot">
+<img src="https://github.com/user-attachments/assets/27315ee5-2bfd-429b-804a-86d35d92f77c" width="800" alt="Project Screenshot 2">
 =======
 # SprintBoard
 >>>>>>> 986bf6666a433b44eafc023bae414b3d37790f67
