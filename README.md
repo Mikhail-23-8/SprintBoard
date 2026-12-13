@@ -105,51 +105,11 @@ The API integration tests use an ephemeral in-memory MongoDB instance, so they d
 ## Screenshots / demo
 
 Run the application locally and capture:
+Home Page
+<img src="https://github.com/user-attachments/assets/eb792bbc-47e8-4a7e-863c-7bd5adadb819" width="800" alt="Project Screenshot 2">
+
+Adding Task
 <img src="https://github.com/user-attachments/assets/27315ee5-2bfd-429b-804a-86d35d92f77c" width="800" alt="Project Screenshot">
-(<Screenshot 2026-12-13 174636.png>)
-
-Add the screenshots to `docs/` and embed them here when captured. No hosted demo is included in this source bundle.
-
-## AI development experience — Code0
-
-**Important:** The following is a development log template, not a claim that Code0 was run in this environment. During your own implementation, install the required Code0 VS Code extension, perform the activities below, and replace the verification notes with what you actually observed. Do not submit unverified AI-use claims.
-
-Suggested 4 activity records:
-
-1. **Application understanding and architecture**
-   - Prompt Code0 to explain the React → Express → MongoDB request flow and identify module boundaries.
-   - Independently verify: trace `client/src/api.js` through `server/src/routes/taskRoutes.js` into the Mongoose model.
-   - Outcome to record: whether its explanation matched the implemented flow and any corrections made.
-
-2. **React component development**
-   - Ask Code0 to review `TaskForm.jsx` and `TaskCard.jsx` for reusable component boundaries and accessible form controls.
-   - Independently verify: create and edit tasks in the browser; check required title, keyboard focus and responsive layout.
-   - Outcome to record: list the suggestions accepted/rejected and the observed UI behavior.
-
-3. **API and database integration**
-   - Ask Code0 to inspect the task schema and REST handlers for validation, invalid IDs and database failures.
-   - Independently verify: send valid/invalid requests and confirm HTTP status codes and persisted MongoDB values.
-   - Outcome to record: document any bug found and the exact fix.
-
-4. **Testing and debugging**
-   - Ask Code0 to propose edge cases for filtering, updating and deleting tasks, then review failing test output.
-   - Independently verify: run `npm test`, inspect assertions and repeat the workflow manually.
-   - Outcome to record: actual test result and any defect fixed.
-
-## Known limitations
-
-- No authentication or multi-user permissions; intended as a small local/demo app.
-- Tasks are not assigned to users and there is no real-time collaboration.
-- Date handling uses the browser's local date display; timezone-specific scheduling is out of scope.
-- Production deployment requires setting environment variables and provisioning MongoDB.
-
-## Submission checklist
-
-- [ ] Install and use Code0; replace the activity template with truthful notes.
-- [ ] Run `npm install`, `npm test`, and `npm run build`.
-- [ ] Test CRUD and filters in a browser against a real MongoDB instance.
-- [ ] Capture and add screenshots under `docs/`.
-- [ ] Push this project to a **public** GitHub repository and replace this README's repository/demo details as appropriate.
 =======
 # SprintBoard
 >>>>>>> 986bf6666a433b44eafc023bae414b3d37790f67
